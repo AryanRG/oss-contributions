@@ -2,7 +2,7 @@
 
 Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external public repositories, grouped by area. Each entry links to the upstream PR and its review history.
 
-**Merged PRs: 116 · Projects: 99**
+**Merged PRs: 118 · Projects: 101**
 
 ## OCR, documents and NLP
 
@@ -120,6 +120,7 @@ Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external publi
 ## Other
 
 - [apache/commons-daemon](https://github.com/apache/commons-daemon): DAEMON-479: Accept wrapped classes in jsvc -check ([#317](https://github.com/apache/commons-daemon/pull/317))
+- [blue-yonder/tsfresh](https://github.com/blue-yonder/tsfresh): Ignore unused categorical IDs during feature extraction ([#1137](https://github.com/blue-yonder/tsfresh/pull/1137))
 - [cvxpy/cvxpy](https://github.com/cvxpy/cvxpy): Fix identity transpose canonicalization in the C++ backend ([#3605](https://github.com/cvxpy/cvxpy/pull/3605))
 - [cvxpy/cvxpylayers](https://github.com/cvxpy/cvxpylayers): Restore floating parameter dtype in Torch solutions ([#256](https://github.com/cvxpy/cvxpylayers/pull/256))
 - [deepset-ai/haystack](https://github.com/deepset-ai/haystack): Reject multi-label cross encoders in SASEvaluator ([#13251](https://github.com/deepset-ai/haystack/pull/13251))
@@ -133,6 +134,7 @@ Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external publi
 - [lezcano/geotorch](https://github.com/lezcano/geotorch): Fix wide AlmostOrthogonal sampling and registration ([#56](https://github.com/lezcano/geotorch/pull/56))
 - [Lightning-AI/torchmetrics](https://github.com/Lightning-AI/torchmetrics): Fix cached compute results after merging metric states ([#3600](https://github.com/Lightning-AI/torchmetrics/pull/3600))
 - [lmcinnes/pynndescent](https://github.com/lmcinnes/pynndescent): Preserve packed-bit query dtype and validate query shapes ([#280](https://github.com/lmcinnes/pynndescent/pull/280))
+- [Nixtla/mlforecast](https://github.com/Nixtla/mlforecast): Preserve fitted groups in partial updates ([#810](https://github.com/Nixtla/mlforecast/pull/810))
 - [nltk/nltk](https://github.com/nltk/nltk): Fix FreqDist cached totals after removing entries ([#3995](https://github.com/nltk/nltk/pull/3995))
 - [optuna/optuna](https://github.com/optuna/optuna): Fix pickling of GA samplers ([#6933](https://github.com/optuna/optuna/pull/6933))
 - [py-why/EconML](https://github.com/py-why/EconML): Preserve model specifications when refitting metalearners ([#1084](https://github.com/py-why/EconML/pull/1084))
