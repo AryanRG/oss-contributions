@@ -2,7 +2,7 @@
 
 Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external public repositories, grouped by area. Each entry links to the upstream PR and its review history.
 
-**Merged PRs: 121 · Projects: 103**
+**Merged PRs: 122 · Projects: 104**
 
 ## OCR, documents and NLP
 
@@ -121,6 +121,7 @@ Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external publi
 ## Other
 
 - [apache/commons-daemon](https://github.com/apache/commons-daemon): DAEMON-479: Accept wrapped classes in jsvc -check ([#317](https://github.com/apache/commons-daemon/pull/317))
+- [bashtage/linearmodels](https://github.com/bashtage/linearmodels): Use dependent groups for positional panel inputs ([#871](https://github.com/bashtage/linearmodels/pull/871))
 - [blue-yonder/tsfresh](https://github.com/blue-yonder/tsfresh): Ignore unused categorical IDs during feature extraction ([#1137](https://github.com/blue-yonder/tsfresh/pull/1137))
 - [cvxpy/cvxpy](https://github.com/cvxpy/cvxpy): Fix identity transpose canonicalization in the C++ backend ([#3605](https://github.com/cvxpy/cvxpy/pull/3605))
 - [cvxpy/cvxpylayers](https://github.com/cvxpy/cvxpylayers): Restore floating parameter dtype in Torch solutions ([#256](https://github.com/cvxpy/cvxpylayers/pull/256))
