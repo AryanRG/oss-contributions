@@ -2,7 +2,7 @@
 
 Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external public repositories, grouped by area. Each entry links to the upstream PR and its review history.
 
-**Merged PRs: 124 · Projects: 106**
+**Merged PRs: 125 · Projects: 106**
 
 ## OCR, documents and NLP
 
@@ -144,6 +144,7 @@ Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external publi
 - [py-why/EconML](https://github.com/py-why/EconML): Preserve model specifications when refitting metalearners ([#1084](https://github.com/py-why/EconML/pull/1084))
 - [pypa/auditwheel](https://github.com/pypa/auditwheel): Honor manylinux aliases in graft policy selection ([#747](https://github.com/pypa/auditwheel/pull/747))
 - [python-hyper/hyperframe](https://github.com/python-hyper/hyperframe): Validate SETTINGS ACK against consumed flags ([#175](https://github.com/python-hyper/hyperframe/pull/175))
+- [python-hyper/hyperframe](https://github.com/python-hyper/hyperframe): Reject unrepresentable body lengths in Frame.serialize() ([#176](https://github.com/python-hyper/hyperframe/pull/176))
 - [python-poetry/poetry-plugin-export](https://github.com/python-poetry/poetry-plugin-export): Preserve exact Python pins in pylock exports ([#375](https://github.com/python-poetry/poetry-plugin-export/pull/375))
 - [python-streamz/streamz](https://github.com/python-streamz/streamz): Fix slice step offsets and empty bounds ([#505](https://github.com/python-streamz/streamz/pull/505))
 - [Quansight-Labs/ndindex](https://github.com/Quansight-Labs/ndindex): Fix axis tracking when reducing trailing slices ([#258](https://github.com/Quansight-Labs/ndindex/pull/258))
