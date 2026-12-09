@@ -2,7 +2,7 @@
 
 Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external public repositories, grouped by area. Each entry links to the upstream PR and its review history.
 
-**Merged PRs: 128 · Projects: 109**
+**Merged PRs: 129 · Projects: 110**
 
 ## OCR, documents and NLP
 
@@ -141,6 +141,7 @@ Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external publi
 - [Lightning-AI/torchmetrics](https://github.com/Lightning-AI/torchmetrics): Fix cached compute results after merging metric states ([#3600](https://github.com/Lightning-AI/torchmetrics/pull/3600))
 - [lmcinnes/pynndescent](https://github.com/lmcinnes/pynndescent): Preserve packed-bit query dtype and validate query shapes ([#280](https://github.com/lmcinnes/pynndescent/pull/280))
 - [lmcinnes/umap](https://github.com/lmcinnes/umap): Preserve output rows when unique input collapses to one sample ([#1320](https://github.com/lmcinnes/umap/pull/1320))
+- [nats-io/nats.py](https://github.com/nats-io/nats.py): Preserve writeinto when reading ObjectStore links ([#1077](https://github.com/nats-io/nats.py/pull/1077))
 - [Nixtla/mlforecast](https://github.com/Nixtla/mlforecast): Preserve fitted groups in partial updates ([#810](https://github.com/Nixtla/mlforecast/pull/810))
 - [nltk/nltk](https://github.com/nltk/nltk): Fix FreqDist cached totals after removing entries ([#3995](https://github.com/nltk/nltk/pull/3995))
 - [optuna/optuna](https://github.com/optuna/optuna): Fix pickling of GA samplers ([#6933](https://github.com/optuna/optuna/pull/6933))
