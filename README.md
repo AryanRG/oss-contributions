@@ -2,7 +2,7 @@
 
 Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external public repositories, grouped by area. Each entry links to the upstream PR and its review history.
 
-**Merged PRs: 129 · Projects: 110**
+**Merged PRs: 130 · Projects: 111**
 
 ## OCR, documents and NLP
 
@@ -158,6 +158,7 @@ Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external publi
 - [scikit-learn-contrib/category_encoders](https://github.com/scikit-learn-contrib/category_encoders): Fix hierarchical target priors for missing and ordered categories ([#556](https://github.com/scikit-learn-contrib/category_encoders/pull/556))
 - [scikit-learn-contrib/MAPIE](https://github.com/scikit-learn-contrib/MAPIE): Fix group alignment after zero-weight filtering ([#1012](https://github.com/scikit-learn-contrib/MAPIE/pull/1012))
 - [stumpy-dev/stumpy](https://github.com/stumpy-dev/stumpy): Fix discord subspace dimension ordering ([#1226](https://github.com/stumpy-dev/stumpy/pull/1226))
+- [xarray-contrib/xskillscore](https://github.com/xarray-contrib/xskillscore): Count matching zeros as zero error in smape ([#492](https://github.com/xarray-contrib/xskillscore/pull/492))
 - [ZhiningLiu1998/imbalanced-ensemble](https://github.com/ZhiningLiu1998/imbalanced-ensemble): Preserve integer random_state when fitting iterative ensembles ([#45](https://github.com/ZhiningLiu1998/imbalanced-ensemble/pull/45))
 
 This page is generated from GitHub's merged-PR records. Open, draft, and closed-unmerged PRs are not counted.
