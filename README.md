@@ -2,7 +2,7 @@
 
 Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external public repositories, grouped by area. Each entry links to the upstream PR and its review history.
 
-**Merged PRs: 130 · Projects: 111**
+**Merged PRs: 131 · Projects: 112**
 
 ## OCR, documents and NLP
 
@@ -144,6 +144,7 @@ Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external publi
 - [nats-io/nats.py](https://github.com/nats-io/nats.py): Preserve writeinto when reading ObjectStore links ([#1077](https://github.com/nats-io/nats.py/pull/1077))
 - [Nixtla/mlforecast](https://github.com/Nixtla/mlforecast): Preserve fitted groups in partial updates ([#810](https://github.com/Nixtla/mlforecast/pull/810))
 - [nltk/nltk](https://github.com/nltk/nltk): Fix FreqDist cached totals after removing entries ([#3995](https://github.com/nltk/nltk/pull/3995))
+- [onnx/sklearn-onnx](https://github.com/onnx/sklearn-onnx): Test bias-only PolynomialFeatures conversion ([#1284](https://github.com/onnx/sklearn-onnx/pull/1284))
 - [optuna/optuna](https://github.com/optuna/optuna): Fix pickling of GA samplers ([#6933](https://github.com/optuna/optuna/pull/6933))
 - [py-why/EconML](https://github.com/py-why/EconML): Preserve model specifications when refitting metalearners ([#1084](https://github.com/py-why/EconML/pull/1084))
 - [pypa/auditwheel](https://github.com/pypa/auditwheel): Honor manylinux aliases in graft policy selection ([#747](https://github.com/pypa/auditwheel/pull/747))
