@@ -2,7 +2,7 @@
 
 Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external public repositories, grouped by area. Each entry links to the upstream PR and its review history.
 
-**Merged PRs: 131 · Projects: 112**
+**Merged PRs: 132 · Projects: 113**
 
 ## OCR, documents and NLP
 
@@ -146,6 +146,7 @@ Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external publi
 - [nltk/nltk](https://github.com/nltk/nltk): Fix FreqDist cached totals after removing entries ([#3995](https://github.com/nltk/nltk/pull/3995))
 - [onnx/sklearn-onnx](https://github.com/onnx/sklearn-onnx): Test bias-only PolynomialFeatures conversion ([#1284](https://github.com/onnx/sklearn-onnx/pull/1284))
 - [optuna/optuna](https://github.com/optuna/optuna): Fix pickling of GA samplers ([#6933](https://github.com/optuna/optuna/pull/6933))
+- [pingdotgg/t3code](https://github.com/pingdotgg/t3code): Keep task notifications from interrupting background compaction ([#55950](https://github.com/pingdotgg/t3code/pull/55950))
 - [py-why/EconML](https://github.com/py-why/EconML): Preserve model specifications when refitting metalearners ([#1084](https://github.com/py-why/EconML/pull/1084))
 - [pypa/auditwheel](https://github.com/pypa/auditwheel): Honor manylinux aliases in graft policy selection ([#747](https://github.com/pypa/auditwheel/pull/747))
 - [python-hyper/hyperframe](https://github.com/python-hyper/hyperframe): Validate SETTINGS ACK against consumed flags ([#175](https://github.com/python-hyper/hyperframe/pull/175))
