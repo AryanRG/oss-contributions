@@ -2,7 +2,7 @@
 
 Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external public repositories, grouped by area. Each entry links to the upstream PR and its review history.
 
-**Merged PRs: 132 · Projects: 113**
+**Merged PRs: 134 · Projects: 114**
 
 ## OCR, documents and NLP
 
@@ -22,6 +22,7 @@ Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external publi
 ## Markdown and parsing
 
 - [executablebooks/markdown-it-py](https://github.com/executablebooks/markdown-it-py): Preserve task markers in indented list code ([#451](https://github.com/executablebooks/markdown-it-py/pull/451))
+- [executablebooks/markdown-it-py](https://github.com/executablebooks/markdown-it-py): Require a separator before multiline reference titles ([#480](https://github.com/executablebooks/markdown-it-py/pull/480))
 - [executablebooks/mdit-py-plugins](https://github.com/executablebooks/mdit-py-plugins): Avoid gfm_autolink hangs in link labels ([#161](https://github.com/executablebooks/mdit-py-plugins/pull/161))
 - [executablebooks/MyST-Parser](https://github.com/executablebooks/MyST-Parser): Preserve literal alt text in HTML images ([#1214](https://github.com/executablebooks/MyST-Parser/pull/1214))
 - [lepture/mistune](https://github.com/lepture/mistune): Fix indented definition-list markers ([#506](https://github.com/lepture/mistune/pull/506))
@@ -148,6 +149,7 @@ Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external publi
 - [optuna/optuna](https://github.com/optuna/optuna): Fix pickling of GA samplers ([#6933](https://github.com/optuna/optuna/pull/6933))
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code): Keep task notifications from interrupting background compaction ([#55950](https://github.com/pingdotgg/t3code/pull/55950))
 - [py-why/EconML](https://github.com/py-why/EconML): Preserve model specifications when refitting metalearners ([#1084](https://github.com/py-why/EconML/pull/1084))
+- [pykeen/pykeen](https://github.com/pykeen/pykeen): Fix filtered label smoothing for cross-entropy sLCWA losses ([#1774](https://github.com/pykeen/pykeen/pull/1774))
 - [pypa/auditwheel](https://github.com/pypa/auditwheel): Honor manylinux aliases in graft policy selection ([#747](https://github.com/pypa/auditwheel/pull/747))
 - [python-hyper/hyperframe](https://github.com/python-hyper/hyperframe): Validate SETTINGS ACK against consumed flags ([#175](https://github.com/python-hyper/hyperframe/pull/175))
 - [python-hyper/hyperframe](https://github.com/python-hyper/hyperframe): Reject unrepresentable body lengths in Frame.serialize() ([#176](https://github.com/python-hyper/hyperframe/pull/176))
