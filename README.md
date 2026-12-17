@@ -2,7 +2,7 @@
 
 Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external public repositories, grouped by area. Each entry links to the upstream PR and its review history.
 
-**Merged PRs: 134 · Projects: 114**
+**Merged PRs: 135 · Projects: 115**
 
 ## OCR, documents and NLP
 
@@ -158,6 +158,7 @@ Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external publi
 - [Quansight-Labs/ndindex](https://github.com/Quansight-Labs/ndindex): Fix axis tracking when reducing trailing slices ([#258](https://github.com/Quansight-Labs/ndindex/pull/258))
 - [scikit-activeml/scikit-activeml](https://github.com/scikit-activeml/scikit-activeml): Preserve array-like sample weights in EMC bootstraps ([#607](https://github.com/scikit-activeml/scikit-activeml/pull/607))
 - [scikit-hep/boost-histogram](https://github.com/scikit-hep/boost-histogram): Normalize vectorized histogram bin indices ([#1210](https://github.com/scikit-hep/boost-histogram/pull/1210))
+- [scikit-hep/iminuit](https://github.com/scikit-hep/iminuit): Transform SciPy gradients correctly for bounded parameters ([#1240](https://github.com/scikit-hep/iminuit/pull/1240))
 - [scikit-learn-contrib/category_encoders](https://github.com/scikit-learn-contrib/category_encoders): Fix RankHot inverse transform dropping reordered columns ([#550](https://github.com/scikit-learn-contrib/category_encoders/pull/550))
 - [scikit-learn-contrib/category_encoders](https://github.com/scikit-learn-contrib/category_encoders): Fix hierarchical target priors for missing and ordered categories ([#556](https://github.com/scikit-learn-contrib/category_encoders/pull/556))
 - [scikit-learn-contrib/MAPIE](https://github.com/scikit-learn-contrib/MAPIE): Fix group alignment after zero-weight filtering ([#1012](https://github.com/scikit-learn-contrib/MAPIE/pull/1012))
