@@ -2,7 +2,7 @@
 
 Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external public repositories, grouped by area. Each entry links to the upstream PR and its review history.
 
-**Merged PRs: 135 · Projects: 115**
+**Merged PRs: 138 · Projects: 117**
 
 ## OCR, documents and NLP
 
@@ -25,6 +25,7 @@ Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external publi
 - [executablebooks/markdown-it-py](https://github.com/executablebooks/markdown-it-py): Require a separator before multiline reference titles ([#480](https://github.com/executablebooks/markdown-it-py/pull/480))
 - [executablebooks/mdit-py-plugins](https://github.com/executablebooks/mdit-py-plugins): Avoid gfm_autolink hangs in link labels ([#161](https://github.com/executablebooks/mdit-py-plugins/pull/161))
 - [executablebooks/MyST-Parser](https://github.com/executablebooks/MyST-Parser): Preserve literal alt text in HTML images ([#1214](https://github.com/executablebooks/MyST-Parser/pull/1214))
+- [executablebooks/MyST-Parser](https://github.com/executablebooks/MyST-Parser): Resolve named external links in eval-rst blocks ([#1252](https://github.com/executablebooks/MyST-Parser/pull/1252))
 - [lepture/mistune](https://github.com/lepture/mistune): Fix indented definition-list markers ([#506](https://github.com/lepture/mistune/pull/506))
 
 ## Machine learning and statistics
@@ -123,8 +124,10 @@ Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external publi
 
 - [apache/commons-csv](https://github.com/apache/commons-csv): Keep full header width for consistency checks ([#638](https://github.com/apache/commons-csv/pull/638))
 - [apache/commons-daemon](https://github.com/apache/commons-daemon): DAEMON-479: Accept wrapped classes in jsvc -check ([#317](https://github.com/apache/commons-daemon/pull/317))
+- [arviz-devs/arviz-base](https://github.com/arviz-devs/arviz-base): Avoid changing input sample dimensions in extract ([#239](https://github.com/arviz-devs/arviz-base/pull/239))
 - [bashtage/linearmodels](https://github.com/bashtage/linearmodels): Use dependent groups for positional panel inputs ([#871](https://github.com/bashtage/linearmodels/pull/871))
 - [blue-yonder/tsfresh](https://github.com/blue-yonder/tsfresh): Ignore unused categorical IDs during feature extraction ([#1137](https://github.com/blue-yonder/tsfresh/pull/1137))
+- [cornellius-gp/linear_operator](https://github.com/cornellius-gp/linear_operator): Fix identity elementwise multiplication ([#156](https://github.com/cornellius-gp/linear_operator/pull/156))
 - [cvxpy/cvxpy](https://github.com/cvxpy/cvxpy): Fix identity transpose canonicalization in the C++ backend ([#3605](https://github.com/cvxpy/cvxpy/pull/3605))
 - [cvxpy/cvxpylayers](https://github.com/cvxpy/cvxpylayers): Restore floating parameter dtype in Torch solutions ([#256](https://github.com/cvxpy/cvxpylayers/pull/256))
 - [deepset-ai/haystack](https://github.com/deepset-ai/haystack): Reject multi-label cross encoders in SASEvaluator ([#13251](https://github.com/deepset-ai/haystack/pull/13251))
