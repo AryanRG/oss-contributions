@@ -2,7 +2,7 @@
 
 Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external public repositories, grouped by area. Each entry links to the upstream PR and its review history.
 
-**Merged PRs: 139 · Projects: 117**
+**Merged PRs: 140 · Projects: 118**
 
 ## OCR, documents and NLP
 
@@ -154,6 +154,7 @@ Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external publi
 - [py-why/EconML](https://github.com/py-why/EconML): Preserve model specifications when refitting metalearners ([#1084](https://github.com/py-why/EconML/pull/1084))
 - [pykeen/pykeen](https://github.com/pykeen/pykeen): Fix filtered label smoothing for cross-entropy sLCWA losses ([#1774](https://github.com/pykeen/pykeen/pull/1774))
 - [pypa/auditwheel](https://github.com/pypa/auditwheel): Honor manylinux aliases in graft policy selection ([#747](https://github.com/pypa/auditwheel/pull/747))
+- [python-hyper/h2](https://github.com/python-hyper/h2): Pass the negotiated frame size to hyperframe during serialization ([#1358](https://github.com/python-hyper/h2/pull/1358))
 - [python-hyper/hyperframe](https://github.com/python-hyper/hyperframe): Validate SETTINGS ACK against consumed flags ([#175](https://github.com/python-hyper/hyperframe/pull/175))
 - [python-hyper/hyperframe](https://github.com/python-hyper/hyperframe): Reject unrepresentable body lengths in Frame.serialize() ([#176](https://github.com/python-hyper/hyperframe/pull/176))
 - [python-poetry/poetry-plugin-export](https://github.com/python-poetry/poetry-plugin-export): Preserve exact Python pins in pylock exports ([#375](https://github.com/python-poetry/poetry-plugin-export/pull/375))
