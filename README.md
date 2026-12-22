@@ -2,7 +2,7 @@
 
 Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external public repositories, grouped by area. Each entry links to the upstream PR and its review history.
 
-**Merged PRs: 140 · Projects: 118**
+**Merged PRs: 141 · Projects: 118**
 
 ## OCR, documents and NLP
 
@@ -134,6 +134,7 @@ Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external publi
 - [dynamicslab/pykoopman](https://github.com/dynamicslab/pykoopman): Preserve retained state coordinates in RBF inverse ([#79](https://github.com/dynamicslab/pykoopman/pull/79))
 - [ekzhu/datasketch](https://github.com/ekzhu/datasketch): Restore weighted MinHash signatures from LSH Forest ([#345](https://github.com/ekzhu/datasketch/pull/345))
 - [esa/torchquad](https://github.com/esa/torchquad): Promote Boolean samples before quadrature ([#271](https://github.com/esa/torchquad/pull/271))
+- [esa/torchquad](https://github.com/esa/torchquad): Derive uniform spacing from integration bounds ([#286](https://github.com/esa/torchquad/pull/286))
 - [facebookresearch/nevergrad](https://github.com/facebookresearch/nevergrad): Fix trailing-axis broadcasting for parameter bounds ([#1725](https://github.com/facebookresearch/nevergrad/pull/1725))
 - [Farama-Foundation/Minari](https://github.com/Farama-Foundation/Minari): Preserve image encoding when combining datasets ([#375](https://github.com/Farama-Foundation/Minari/pull/375))
 - [google-deepmind/optax](https://github.com/google-deepmind/optax): Handle empty parameter groups in flatten ([#1839](https://github.com/google-deepmind/optax/pull/1839))
