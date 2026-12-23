@@ -2,7 +2,7 @@
 
 Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external public repositories, grouped by area. Each entry links to the upstream PR and its review history.
 
-**Merged PRs: 141 · Projects: 118**
+**Merged PRs: 142 · Projects: 119**
 
 ## OCR, documents and NLP
 
@@ -139,6 +139,7 @@ Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external publi
 - [Farama-Foundation/Minari](https://github.com/Farama-Foundation/Minari): Preserve image encoding when combining datasets ([#375](https://github.com/Farama-Foundation/Minari/pull/375))
 - [google-deepmind/optax](https://github.com/google-deepmind/optax): Handle empty parameter groups in flatten ([#1839](https://github.com/google-deepmind/optax/pull/1839))
 - [h5netcdf/h5netcdf](https://github.com/h5netcdf/h5netcdf): Fix legacy negative-index writes on unlimited dimensions ([#341](https://github.com/h5netcdf/h5netcdf/pull/341))
+- [HIPS/autograd](https://github.com/HIPS/autograd): Fix einsum gradients for broadcasted contraction axes ([#900](https://github.com/HIPS/autograd/pull/900))
 - [jsonpickle/jsonpickle](https://github.com/jsonpickle/jsonpickle): Fix Fortran array layout when decoding binary NumPy data ([#651](https://github.com/jsonpickle/jsonpickle/pull/651))
 - [kozistr/pytorch_optimizer](https://github.com/kozistr/pytorch_optimizer): Restore cosine restart schedules when resuming ([#670](https://github.com/kozistr/pytorch_optimizer/pull/670))
 - [lab-cosmo/torch-pme](https://github.com/lab-cosmo/torch-pme): Fix slab corrections in combined potentials ([#226](https://github.com/lab-cosmo/torch-pme/pull/226))
