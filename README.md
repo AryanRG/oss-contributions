@@ -2,7 +2,7 @@
 
 Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external public repositories, grouped by area. Each entry links to the upstream PR and its review history.
 
-**Merged PRs: 142 · Projects: 119**
+**Merged PRs: 145 · Projects: 121**
 
 ## OCR, documents and NLP
 
@@ -128,6 +128,7 @@ Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external publi
 - [bashtage/linearmodels](https://github.com/bashtage/linearmodels): Use dependent groups for positional panel inputs ([#871](https://github.com/bashtage/linearmodels/pull/871))
 - [blue-yonder/tsfresh](https://github.com/blue-yonder/tsfresh): Ignore unused categorical IDs during feature extraction ([#1137](https://github.com/blue-yonder/tsfresh/pull/1137))
 - [cornellius-gp/linear_operator](https://github.com/cornellius-gp/linear_operator): Fix identity elementwise multiplication ([#156](https://github.com/cornellius-gp/linear_operator/pull/156))
+- [cornellius-gp/linear_operator](https://github.com/cornellius-gp/linear_operator): Fix negative integer indexing along a concatenated dimension ([#168](https://github.com/cornellius-gp/linear_operator/pull/168))
 - [cvxpy/cvxpy](https://github.com/cvxpy/cvxpy): Fix identity transpose canonicalization in the C++ backend ([#3605](https://github.com/cvxpy/cvxpy/pull/3605))
 - [cvxpy/cvxpylayers](https://github.com/cvxpy/cvxpylayers): Restore floating parameter dtype in Torch solutions ([#256](https://github.com/cvxpy/cvxpylayers/pull/256))
 - [deepset-ai/haystack](https://github.com/deepset-ai/haystack): Reject multi-label cross encoders in SASEvaluator ([#13251](https://github.com/deepset-ai/haystack/pull/13251))
@@ -153,6 +154,7 @@ Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external publi
 - [onnx/sklearn-onnx](https://github.com/onnx/sklearn-onnx): Test bias-only PolynomialFeatures conversion ([#1284](https://github.com/onnx/sklearn-onnx/pull/1284))
 - [optuna/optuna](https://github.com/optuna/optuna): Fix pickling of GA samplers ([#6933](https://github.com/optuna/optuna/pull/6933))
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code): Keep task notifications from interrupting background compaction ([#55950](https://github.com/pingdotgg/t3code/pull/55950))
+- [py-why/causal-learn](https://github.com/py-why/causal-learn): Preserve the opposite endpoint when reapplying an arrowhead ([#282](https://github.com/py-why/causal-learn/pull/282))
 - [py-why/EconML](https://github.com/py-why/EconML): Preserve model specifications when refitting metalearners ([#1084](https://github.com/py-why/EconML/pull/1084))
 - [pykeen/pykeen](https://github.com/pykeen/pykeen): Fix filtered label smoothing for cross-entropy sLCWA losses ([#1774](https://github.com/pykeen/pykeen/pull/1774))
 - [pypa/auditwheel](https://github.com/pypa/auditwheel): Honor manylinux aliases in graft policy selection ([#747](https://github.com/pypa/auditwheel/pull/747))
@@ -169,6 +171,7 @@ Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external publi
 - [scikit-learn-contrib/category_encoders](https://github.com/scikit-learn-contrib/category_encoders): Fix RankHot inverse transform dropping reordered columns ([#550](https://github.com/scikit-learn-contrib/category_encoders/pull/550))
 - [scikit-learn-contrib/category_encoders](https://github.com/scikit-learn-contrib/category_encoders): Fix hierarchical target priors for missing and ordered categories ([#556](https://github.com/scikit-learn-contrib/category_encoders/pull/556))
 - [scikit-learn-contrib/MAPIE](https://github.com/scikit-learn-contrib/MAPIE): Fix group alignment after zero-weight filtering ([#1012](https://github.com/scikit-learn-contrib/MAPIE/pull/1012))
+- [stanfordmlgroup/ngboost](https://github.com/stanfordmlgroup/ngboost): Fix NormalFixedMean marginal initialization ([#465](https://github.com/stanfordmlgroup/ngboost/pull/465))
 - [stumpy-dev/stumpy](https://github.com/stumpy-dev/stumpy): Fix discord subspace dimension ordering ([#1226](https://github.com/stumpy-dev/stumpy/pull/1226))
 - [xarray-contrib/xskillscore](https://github.com/xarray-contrib/xskillscore): Count matching zeros as zero error in smape ([#492](https://github.com/xarray-contrib/xskillscore/pull/492))
 - [ZhiningLiu1998/imbalanced-ensemble](https://github.com/ZhiningLiu1998/imbalanced-ensemble): Preserve integer random_state when fitting iterative ensembles ([#45](https://github.com/ZhiningLiu1998/imbalanced-ensemble/pull/45))
