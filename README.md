@@ -2,7 +2,7 @@
 
 Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external public repositories, grouped by area. Each entry links to the upstream PR and its review history.
 
-**Merged PRs: 145 · Projects: 121**
+**Merged PRs: 146 · Projects: 122**
 
 ## OCR, documents and NLP
 
@@ -131,6 +131,7 @@ Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external publi
 - [cornellius-gp/linear_operator](https://github.com/cornellius-gp/linear_operator): Fix negative integer indexing along a concatenated dimension ([#168](https://github.com/cornellius-gp/linear_operator/pull/168))
 - [cvxpy/cvxpy](https://github.com/cvxpy/cvxpy): Fix identity transpose canonicalization in the C++ backend ([#3605](https://github.com/cvxpy/cvxpy/pull/3605))
 - [cvxpy/cvxpylayers](https://github.com/cvxpy/cvxpylayers): Restore floating parameter dtype in Torch solutions ([#256](https://github.com/cvxpy/cvxpylayers/pull/256))
+- [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams): Feat(mcp): agents can read files attached to a message ([#1631](https://github.com/danieldaeschle/rusty-teams/pull/1631))
 - [deepset-ai/haystack](https://github.com/deepset-ai/haystack): Reject multi-label cross encoders in SASEvaluator ([#13251](https://github.com/deepset-ai/haystack/pull/13251))
 - [dynamicslab/pykoopman](https://github.com/dynamicslab/pykoopman): Preserve retained state coordinates in RBF inverse ([#79](https://github.com/dynamicslab/pykoopman/pull/79))
 - [ekzhu/datasketch](https://github.com/ekzhu/datasketch): Restore weighted MinHash signatures from LSH Forest ([#345](https://github.com/ekzhu/datasketch/pull/345))
