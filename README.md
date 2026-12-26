@@ -2,7 +2,7 @@
 
 Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external public repositories, grouped by area. Each entry links to the upstream PR and its review history.
 
-**Merged PRs: 146 · Projects: 122**
+**Merged PRs: 148 · Projects: 122**
 
 ## OCR, documents and NLP
 
@@ -132,6 +132,7 @@ Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external publi
 - [cvxpy/cvxpy](https://github.com/cvxpy/cvxpy): Fix identity transpose canonicalization in the C++ backend ([#3605](https://github.com/cvxpy/cvxpy/pull/3605))
 - [cvxpy/cvxpylayers](https://github.com/cvxpy/cvxpylayers): Restore floating parameter dtype in Torch solutions ([#256](https://github.com/cvxpy/cvxpylayers/pull/256))
 - [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams): Feat(mcp): agents can read files attached to a message ([#1631](https://github.com/danieldaeschle/rusty-teams/pull/1631))
+- [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams): Feat(mcp): agents can send a picture by its path ([#1731](https://github.com/danieldaeschle/rusty-teams/pull/1731))
 - [deepset-ai/haystack](https://github.com/deepset-ai/haystack): Reject multi-label cross encoders in SASEvaluator ([#13251](https://github.com/deepset-ai/haystack/pull/13251))
 - [dynamicslab/pykoopman](https://github.com/dynamicslab/pykoopman): Preserve retained state coordinates in RBF inverse ([#79](https://github.com/dynamicslab/pykoopman/pull/79))
 - [ekzhu/datasketch](https://github.com/ekzhu/datasketch): Restore weighted MinHash signatures from LSH Forest ([#345](https://github.com/ekzhu/datasketch/pull/345))
@@ -159,6 +160,7 @@ Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external publi
 - [py-why/EconML](https://github.com/py-why/EconML): Preserve model specifications when refitting metalearners ([#1084](https://github.com/py-why/EconML/pull/1084))
 - [pykeen/pykeen](https://github.com/pykeen/pykeen): Fix filtered label smoothing for cross-entropy sLCWA losses ([#1774](https://github.com/pykeen/pykeen/pull/1774))
 - [pypa/auditwheel](https://github.com/pypa/auditwheel): Honor manylinux aliases in graft policy selection ([#747](https://github.com/pypa/auditwheel/pull/747))
+- [python-hyper/h2](https://github.com/python-hyper/h2): Account for promised stream ID when fragmenting PUSH_PROMISE ([#1338](https://github.com/python-hyper/h2/pull/1338))
 - [python-hyper/h2](https://github.com/python-hyper/h2): Pass the negotiated frame size to hyperframe during serialization ([#1358](https://github.com/python-hyper/h2/pull/1358))
 - [python-hyper/hyperframe](https://github.com/python-hyper/hyperframe): Validate SETTINGS ACK against consumed flags ([#175](https://github.com/python-hyper/hyperframe/pull/175))
 - [python-hyper/hyperframe](https://github.com/python-hyper/hyperframe): Reject unrepresentable body lengths in Frame.serialize() ([#176](https://github.com/python-hyper/hyperframe/pull/176))
