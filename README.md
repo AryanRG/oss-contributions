@@ -2,7 +2,7 @@
 
 Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external public repositories, grouped by area. Each entry links to the upstream PR and its review history.
 
-**Merged PRs: 149 · Projects: 123**
+**Merged PRs: 151 · Projects: 124**
 
 ## OCR, documents and NLP
 
@@ -122,6 +122,7 @@ Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external publi
 
 ## Other
 
+- [agronholm/typeguard](https://github.com/agronholm/typeguard): Fix protocol ClassVar value checking and Self scope ([#606](https://github.com/agronholm/typeguard/pull/606))
 - [apache/commons-csv](https://github.com/apache/commons-csv): Keep full header width for consistency checks ([#638](https://github.com/apache/commons-csv/pull/638))
 - [apache/commons-daemon](https://github.com/apache/commons-daemon): DAEMON-479: Accept wrapped classes in jsvc -check ([#317](https://github.com/apache/commons-daemon/pull/317))
 - [arviz-devs/arviz-base](https://github.com/arviz-devs/arviz-base): Avoid changing input sample dimensions in extract ([#239](https://github.com/arviz-devs/arviz-base/pull/239))
@@ -133,6 +134,7 @@ Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external publi
 - [cvxpy/cvxpylayers](https://github.com/cvxpy/cvxpylayers): Restore floating parameter dtype in Torch solutions ([#256](https://github.com/cvxpy/cvxpylayers/pull/256))
 - [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams): Feat(mcp): agents can read files attached to a message ([#1631](https://github.com/danieldaeschle/rusty-teams/pull/1631))
 - [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams): Feat(mcp): agents can send a picture by its path ([#1731](https://github.com/danieldaeschle/rusty-teams/pull/1731))
+- [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams): Feat(mcp): send files and images from allowed folders without review ([#1855](https://github.com/danieldaeschle/rusty-teams/pull/1855))
 - [deepset-ai/haystack](https://github.com/deepset-ai/haystack): Reject multi-label cross encoders in SASEvaluator ([#13251](https://github.com/deepset-ai/haystack/pull/13251))
 - [dynamicslab/pykoopman](https://github.com/dynamicslab/pykoopman): Preserve retained state coordinates in RBF inverse ([#79](https://github.com/dynamicslab/pykoopman/pull/79))
 - [ekzhu/datasketch](https://github.com/ekzhu/datasketch): Restore weighted MinHash signatures from LSH Forest ([#345](https://github.com/ekzhu/datasketch/pull/345))
