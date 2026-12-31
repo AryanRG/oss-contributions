@@ -2,7 +2,7 @@
 
 Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external public repositories, grouped by area. Each entry links to the upstream PR and its review history.
 
-**Merged PRs: 152 · Projects: 125**
+**Merged PRs: 153 · Projects: 126**
 
 ## OCR, documents and NLP
 
@@ -151,6 +151,7 @@ Merged pull requests by [@AryanRG](https://github.com/AryanRG) in external publi
 - [lab-cosmo/torch-pme](https://github.com/lab-cosmo/torch-pme): Fix slab corrections in combined potentials ([#226](https://github.com/lab-cosmo/torch-pme/pull/226))
 - [lezcano/geotorch](https://github.com/lezcano/geotorch): Fix wide AlmostOrthogonal sampling and registration ([#56](https://github.com/lezcano/geotorch/pull/56))
 - [Lightning-AI/torchmetrics](https://github.com/Lightning-AI/torchmetrics): Fix cached compute results after merging metric states ([#3600](https://github.com/Lightning-AI/torchmetrics/pull/3600))
+- [llmware-ai/llmware](https://github.com/llmware-ai/llmware): Fix exact phrase matches at the end of text ([#1323](https://github.com/llmware-ai/llmware/pull/1323))
 - [lmcinnes/pynndescent](https://github.com/lmcinnes/pynndescent): Preserve packed-bit query dtype and validate query shapes ([#280](https://github.com/lmcinnes/pynndescent/pull/280))
 - [lmcinnes/umap](https://github.com/lmcinnes/umap): Preserve output rows when unique input collapses to one sample ([#1320](https://github.com/lmcinnes/umap/pull/1320))
 - [microsoft/FLAML](https://github.com/microsoft/FLAML): Use full training labels for holdout classification scoring ([#1642](https://github.com/microsoft/FLAML/pull/1642))
